@@ -1,0 +1,86 @@
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\cam_display.v'
+Analyzing Verilog file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\gowin_clkdiv\gowin_clkdiv.v'
+Analyzing Verilog file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\gowin_rpll\gowin_rpll.v'
+Analyzing Verilog file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\hdmi\svo_defines.vh'
+Analyzing Verilog file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\hdmi\svo_enc.v'
+Analyzing included file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\hdmi\svo_defines.vh'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\hdmi\svo_enc.v":21)
+Back to file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\hdmi\svo_enc.v'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\hdmi\svo_enc.v":21)
+Analyzing Verilog file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\hdmi\svo_tmds.v'
+Analyzing included file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\hdmi\svo_defines.vh'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\hdmi\svo_tmds.v":21)
+Back to file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\hdmi\svo_tmds.v'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\hdmi\svo_tmds.v":21)
+Analyzing Verilog file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\psram_memory_interface_hs\psram_memory_interface_hs.v'
+Analyzing Verilog file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\svo_hdmi.v'
+Analyzing included file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\hdmi\svo_defines.vh'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\svo_hdmi.v":21)
+Back to file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\svo_hdmi.v'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\svo_hdmi.v":21)
+Analyzing Verilog file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\common\reset_sync.v'
+Analyzing Verilog file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\camera\ov9281_controller.v'
+Analyzing Verilog file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\camera\camera_capture.v'
+Analyzing Verilog file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\video\hdmi_clocking.v'
+Analyzing Verilog file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\video\video_debug_cdc.v'
+Analyzing Verilog file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\video\psram_framebuffer.v'
+Analyzing Verilog file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\debug\uart_tx.v'
+Analyzing Verilog file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\debug\uart_telemetry.v'
+Analyzing Verilog file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\debug\camera_timing_monitor.v'
+Analyzing Verilog file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\debug\pipeline_monitor.v'
+Analyzing Verilog file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\debug\system_diagnostics.v'
+Analyzing Verilog file 'C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\debug\top_debug.v'
+Compiling module 'top'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\debug\top_debug.v":1)
+Compiling module 'ov9281_controller'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\camera\ov9281_controller.v":1)
+Compiling module 'camera_capture'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\camera\camera_capture.v":1)
+Compiling module 'camera_timing_monitor'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\debug\camera_timing_monitor.v":1)
+Compiling module 'hdmi_clocking'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\video\hdmi_clocking.v":1)
+Compiling module 'Gowin_rPLL'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\gowin_rpll\gowin_rpll.v":9)
+Compiling module 'Gowin_CLKDIV'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\gowin_clkdiv\gowin_clkdiv.v":9)
+Compiling module 'Reset_Sync'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\common\reset_sync.v":1)
+Compiling module 'psram_framebuffer'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\video\psram_framebuffer.v":1)
+Extracting RAM for identifier 'bank_wr0_a'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\video\psram_framebuffer.v":261)
+Extracting RAM for identifier 'bank_wr1_a'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\video\psram_framebuffer.v":262)
+Extracting RAM for identifier 'bank_wr2_a'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\video\psram_framebuffer.v":263)
+Extracting RAM for identifier 'bank_wr3_a'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\video\psram_framebuffer.v":264)
+Extracting RAM for identifier 'bank_wr0_b'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\video\psram_framebuffer.v":266)
+Extracting RAM for identifier 'bank_wr1_b'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\video\psram_framebuffer.v":267)
+Extracting RAM for identifier 'bank_wr2_b'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\video\psram_framebuffer.v":268)
+Extracting RAM for identifier 'bank_wr3_b'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\video\psram_framebuffer.v":269)
+Extracting RAM for identifier 'bank_rd0_a'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\video\psram_framebuffer.v":271)
+Extracting RAM for identifier 'bank_rd1_a'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\video\psram_framebuffer.v":272)
+Extracting RAM for identifier 'bank_rd2_a'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\video\psram_framebuffer.v":273)
+Extracting RAM for identifier 'bank_rd3_a'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\video\psram_framebuffer.v":274)
+Extracting RAM for identifier 'bank_rd0_b'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\video\psram_framebuffer.v":276)
+Extracting RAM for identifier 'bank_rd1_b'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\video\psram_framebuffer.v":277)
+Extracting RAM for identifier 'bank_rd2_b'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\video\psram_framebuffer.v":278)
+Extracting RAM for identifier 'bank_rd3_b'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\video\psram_framebuffer.v":279)
+Compiling module '**'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\psram_memory_interface_hs\psram_memory_interface_hs.v":3500)
+Compiling module 'pipeline_monitor'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\debug\pipeline_monitor.v":1)
+Compiling module 'system_diagnostics'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\debug\system_diagnostics.v":1)
+Compiling module 'uart_telemetry'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\debug\uart_telemetry.v":1)
+Compiling module 'uart_tx'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\debug\uart_tx.v":1)
+Compiling module 'video_debug_cdc'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\video\video_debug_cdc.v":1)
+Compiling module 'svo_hdmi'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\svo_hdmi.v":23)
+Compiling module 'cam_display'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\cam_display.v":3)
+Compiling module 'svo_enc(SVO_MODE="640x480V")'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\hdmi\svo_enc.v":23)
+Extracting RAM for identifier 'ctrl_fifo'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\hdmi\svo_enc.v":48)
+Extracting RAM for identifier 'pixel_fifo'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\hdmi\svo_enc.v":51)
+Extracting RAM for identifier 'out_fifo'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\hdmi\svo_enc.v":54)
+Compiling module 'svo_tmds'("C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\src\hdmi\svo_tmds.v":23)
+NOTE  (EX0101) : Current top module is "top"
+[5%] Running netlist conversion ...
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+[95%] Generate netlist file "C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\impl\gwsynthesis\camera_hdmi_architecture_v2.vg" completed
+[100%] Generate report file "C:\Users\Auror\TangNano_ov9281_hdmi_architecture_v2\impl\gwsynthesis\camera_hdmi_architecture_v2_syn.rpt.html" completed
+GowinSynthesis finish

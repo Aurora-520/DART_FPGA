@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE gowin-fpga-project []>
+<Project>
+  <Template>FPGA</Template>
+  <Version>5</Version>
+  <Device name="GW1NR-9C" pn="GW1NR-LV9QN88PC6/I5">gw1nr9c-004</Device>
+  <FileList>
+    <File path="src/cam_display.v" type="file.verilog" enable="1" />
+    <File path="src/gowin_clkdiv/gowin_clkdiv.v" type="file.verilog" enable="1" />
+    <File path="src/gowin_rpll/gowin_rpll.v" type="file.verilog" enable="1" />
+    <File path="src/hdmi/svo_defines.vh" type="file.verilog" enable="1" />
+    <File path="src/hdmi/svo_enc.v" type="file.verilog" enable="1" />
+    <File path="src/hdmi/svo_tmds.v" type="file.verilog" enable="1" />
+    <File path="src/psram_memory_interface_hs/psram_memory_interface_hs.v" type="file.verilog" enable="1" />
+    <File path="src/svo_hdmi.v" type="file.verilog" enable="1" />
+    <File path="src/common/reset_sync.v" type="file.verilog" enable="1" />
+    <File path="src/camera/ov9281_controller.v" type="file.verilog" enable="1" />
+    <File path="src/camera/camera_capture.v" type="file.verilog" enable="1" />
+    <File path="src/video/hdmi_clocking.v" type="file.verilog" enable="1" />
+    <File path="src/video/video_debug_cdc.v" type="file.verilog" enable="1" />
+    <File path="src/video/psram_framebuffer.v" type="file.verilog" enable="1" />
+    <File path="src/debug/uart_tx.v" type="file.verilog" enable="1" />
+    <File path="src/debug/uart_telemetry.v" type="file.verilog" enable="1" />
+    <File path="src/debug/camera_timing_monitor.v" type="file.verilog" enable="1" />
+    <File path="src/debug/pipeline_monitor.v" type="file.verilog" enable="1" />
+    <File path="src/debug/system_diagnostics.v" type="file.verilog" enable="1" />
+    <File path="src/debug/top_debug.v" type="file.verilog" enable="1" />
+    <File path="src/camera_hdmi_debug.cst" type="file.cst" enable="1" />
+    <File path="src/hdmi_debug.sdc" type="file.sdc" enable="1" />
+  </FileList>
+</Project>
